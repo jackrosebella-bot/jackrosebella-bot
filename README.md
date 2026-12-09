@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌸 Hi, I'm Bella 🦋
+# 🌸 Hi, I'm Bella 🌸
 
 **System development student at KYH · Stockholm, Sweden**
 
